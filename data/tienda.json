@@ -1,0 +1,27 @@
+{
+  "nombre": "Aposento Alto",
+  "claim": "Accesorios para el hogar, uso personal y textiles",
+  "descripcionCorta": "Una selección pequeña de piezas útiles y bonitas: textiles, accesorios para el hogar y cuidado personal. Elegidas una a una, para durar.",
+  "whatsapp": "5352474421",
+  "whatsappVisible": "+53 52474421",
+  "email": "fernandezdahector9@gmail.com",
+  "direccion": "Camagüey, Cuba",
+  "horario": "Lun – Sáb · 10:00 a 18:00",
+  "envios": "Entrega en Sibanicú según oferta",
+  "moneda": "CUP",
+  "locale": "es-ES",
+  "mostrarPrecios": true,
+  "textoConsultar": "Consultar precio",
+  "categorias": [
+    "Textil",
+    "Accesorios",
+    "Cuidado"
+  ],
+  "saludoWhatsapp": "¡Hola! Quiero hacer un pedido:",
+  "cierreWhatsapp": "¿Me confirmáis disponibilidad y forma de entrega? Gracias.",
+  "historiaTitulo": "Pocas cosas, bien elegidas",
+  "historiaTexto": [
+    "Aposento Alto nace de una idea simple: rodearse de objetos que no sobren. Cada pieza del catálogo está pensada para durar, para envejecer bien y para tener un sitio en la vida diaria.",
+    "Trabajamos con talleres pequeños y proveedores de confianza. Por eso el catálogo cambia poco y se renueva despacio: preferimos conocer bien lo que vendemos."
+  ]
+}

@@ -1,0 +1,185 @@
+[
+  {
+    "id": "bebe-manta",
+    "nombre": "Mantitas para bebé",
+    "categoria": "Textil",
+    "precio": 3800,
+    "imagen": "assets/img/productos/mantitas-para-bebe.jpg",
+    "descripcion": "Mantitas estampadas para bebés",
+    "detalles": [],
+    "variantes": [],
+    "sku": "BEB-TAS_1",
+    "destacado": true,
+    "nuevo": true,
+    "disponible": true
+  },
+  {
+    "id": "palillera-plastica",
+    "nombre": "Palillera plástica",
+    "categoria": "Accesorios",
+    "precio": 4500,
+    "imagen": "assets/img/productos/palillera-plastica.jpg",
+    "descripcion": "Ya puede colgar la ropa de bebé dentro de la habitación en los tiempos nublados y de lluvia.",
+    "detalles": [
+      {
+        "etiqueta": "Material",
+        "valor": "Plástico fuerte"
+      },
+      {
+        "etiqueta": "Palillos",
+        "valor": "16"
+      }
+    ],
+    "variantes": [
+      {
+        "nombre": "Color",
+        "opciones": [
+          "Azul Turquesa",
+          "Rosado"
+        ]
+      }
+    ],
+    "sku": "PLA-PAL",
+    "destacado": true,
+    "nuevo": true,
+    "disponible": true
+  },
+  {
+    "id": "juego-dormir1",
+    "nombre": "Juego de dormir Lovely",
+    "categoria": "Textil",
+    "precio": 3800,
+    "imagen": "assets/img/productos/juego-dormir-lovely.jpg",
+    "descripcion": "Comodidad y estilo en tus noches",
+    "detalles": [],
+    "variantes": [
+      {
+        "nombre": "Talla",
+        "opciones": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "sku": "JGO-DOR-01",
+    "destacado": true,
+    "nuevo": true,
+    "disponible": true
+  },
+  {
+    "id": "juego-dormir2",
+    "nombre": "Juego de dormir 2",
+    "categoria": "Textil",
+    "precio": 3800,
+    "imagen": "assets/img/productos/juego-dormir-2.jpg",
+    "descripcion": "Comodidad y estilo en tus noches",
+    "detalles": [],
+    "variantes": [
+      {
+        "nombre": "Talla",
+        "opciones": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      }
+    ],
+    "sku": "JGO-DOR-02",
+    "destacado": false,
+    "nuevo": true,
+    "disponible": true
+  },
+  {
+    "id": "juego-dormir3",
+    "nombre": "Juego de dormir 3",
+    "categoria": "Textil",
+    "precio": 3800,
+    "imagen": "assets/img/productos/juego-dormir-3.jpg",
+    "descripcion": "Comodidad y estilo en tus noches",
+    "detalles": [],
+    "variantes": [
+      {
+        "nombre": "Talla",
+        "opciones": [
+          "S",
+          "M",
+          "L"
+        ]
+      },
+      {
+        "nombre": "Color",
+        "opciones": [
+          "Azul fuerte",
+          "azul claro",
+          "violeta"
+        ]
+      }
+    ],
+    "sku": "JGO-DOR-03",
+    "destacado": false,
+    "nuevo": true,
+    "disponible": true
+  },
+  {
+    "id": "peine-liendrero",
+    "nombre": "Peines para piojos",
+    "categoria": "Accesorios",
+    "precio": 800,
+    "imagen": "assets/img/productos/peine-para-piojos.jpg",
+    "descripcion": "Dientes ultra finos de acero inoxidable. Todo tipo de cabello. Fácil de usar. Remueve piojos y liendras.",
+    "detalles": [],
+    "variantes": [
+      {
+        "nombre": "Color",
+        "opciones": [
+          "rojo",
+          "azul",
+          "verde",
+          "rosado"
+        ]
+      }
+    ],
+    "sku": "PEI-LIE",
+    "destacado": false,
+    "nuevo": true,
+    "disponible": true
+  },
+  {
+    "id": "peine-grande",
+    "nombre": "Peine de Dientes Grandes",
+    "categoria": "Accesorios",
+    "precio": 800,
+    "imagen": "assets/img/productos/peine-dientes-grandes.jpg",
+    "descripcion": "Para desenredar fácilmente el pelo. reduce el frizz. Ideal para todo tipo de cabellos.",
+    "detalles": [
+      {
+        "etiqueta": "Material",
+        "valor": "Plástico"
+      }
+    ],
+    "variantes": [],
+    "sku": "PEI-GRA",
+    "destacado": false,
+    "nuevo": true,
+    "disponible": true
+  },
+  {
+    "id": "remesa",
+    "nombre": "Remesas",
+    "categoria": "Cuidado",
+    "precio": null,
+    "imagen": "assets/img/productos/remesa.jpg",
+    "descripcion": "Remesas por Zelle, trato presencial. A 1 % 100 o más. A 2% menos de 100.",
+    "detalles": [],
+    "variantes": [],
+    "sku": "REM-ESA",
+    "destacado": true,
+    "nuevo": true,
+    "disponible": true
+  }
+]

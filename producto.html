@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pieza · Aposento Alto</title>
+  <meta name="description" content="Detalle de una pieza de Aposento Alto. Elige opciones, añade al pedido y envía por WhatsApp.">
+  <meta name="theme-color" content="#2b3428">
+  <meta property="og:title" content="Pieza · Aposento Alto">
+  <meta property="og:description" content="Detalle de una pieza de Aposento Alto. Pedidos por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="producto">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div data-layout="header"></div>
+
+  <main id="contenido">
+    <nav class="breadcrumb container" id="miga" aria-label="Ruta de navegación"></nav>
+
+    <section class="container product-page" id="producto-detalle" aria-busy="true" aria-live="polite">
+      <p class="loading">Cargando pieza…</p>
+    </section>
+
+    <section class="section section-alt" id="relacionados" aria-labelledby="titulo-relacionados" hidden>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Sigue mirando</p>
+            <h2 id="titulo-relacionados">También te puede gustar</h2>
+          </div>
+          <a class="link-arrow" href="catalogo.html">
+            Ver todo
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="grid" id="grid-relacionados"></div>
+      </div>
+    </section>
+  </main>
+
+  <div data-layout="footer"></div>
+
+  <noscript>
+    <p class="noscript">Esta tienda necesita JavaScript para mostrar el catálogo y preparar tu pedido de WhatsApp. Actívalo en tu navegador.</p>
+  </noscript>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
